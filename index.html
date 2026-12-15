@@ -4,161 +4,121 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0C0F13">
-<title>Cogdesk OS: a Rust-powered workspace for Android</title>
-<meta name="description" content="Cogdesk OS is an Android workspace app with a native interface and a Rust engine. Early test build, built by Solontrich.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C0F13'/%3E%3Cpath d='M32 10l22 22-22 22-22-22z' fill='none' stroke='%23DA7736' stroke-width='6'/%3E%3C/svg%3E">
+<title>Egui Desk OS | Built by Solontrich</title>
+<meta name="description" content="Egui Desk OS is a touch-first Android workspace with a native interface and a Rust engine. Built by Solontrich.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C0F13'/%3E%3Cpath d='M14 18h36M14 32h28M14 46h36' stroke='%23DA7736' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="top"><div class="wrap bar">
-  <a class="brand" href="#top"><span class="mark">◈</span><span><b>COGDESK OS</b><small>BUILT BY SOLONTRICH</small></span></a>
+  <a class="brand" href="#top"><span class="mark">▤</span><span><b>EGUI DESK OS</b><small>BUILT BY SOLONTRICH</small></span></a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav">
-    <a href="#features">Features</a><a href="#download">Download</a><a href="#install">Install</a><a href="#status">Status</a><a href="#roadmap">Roadmap</a><a href="#source">Source</a>
+    <a href="#features">Features</a><a href="#download">Download</a><a href="#install">Install</a><a href="#status">Status</a><a href="#roadmap">Roadmap</a>
   </nav>
 </div></header>
 
 <main id="top">
 <section class="wrap hero">
   <div>
-    <span class="chip">ANDROID · RUST ENGINE · EARLY TEST BUILD</span>
-    <h1>A focused workspace for your phone.</h1>
-    <p class="lead">Cogdesk OS is an Android app with a native interface and a Rust engine. It runs beside Android and does not replace it.</p>
-    <div class="actions"><a class="btn" href="#download">Download the test build</a><a class="btn ghost" href="https://github.com/Solontrich-system/egui-desk-os">View source</a></div>
-    <p class="fine">Version 0.3.0 debug build. Expect missing features and bugs.</p>
+    <span class="chip">ANDROID · RUST ENGINE · VERSION 0.3.0</span>
+    <h1>Your phone. A new desktop-style workspace.</h1>
+    <p class="lead">Egui Desk OS brings a touch-first workspace to Android. It pairs a native interface with a Rust engine.</p>
+    <div class="actions"><a class="btn" href="downloads/app-release.apk" download="Egui-Desk-OS-0.3.0-arm64.apk">Download Egui Desk OS</a><a class="btn ghost" href="#features">Explore features</a></div>
+    <p class="fine">Signed ARM64 release build. Requires Android 8.0 or later.</p>
   </div>
   <div class="phone hero-phone" aria-hidden="true">
-    <div class="p-head"><span class="mark">◈</span><div><b>COGDESK OS</b><small>BUILT BY SOLONTRICH</small></div><em>ANDROID</em></div>
+    <div class="p-head"><span class="mark">▤</span><div><b>EGUI DESK OS</b><small>BUILT BY SOLONTRICH</small></div><em>ANDROID</em></div>
     <div class="p-body">
-      <small class="eyebrow">WORKSPACE / OVERVIEW</small><h3>Welcome to Cogdesk</h3>
-      <div class="card"><small class="eyebrow">COGDESK OS</small><p class="big">A focused space for your work.</p><p class="muted">Rust-powered storage with a native Android interface.</p><span class="pill">Open file manager</span></div>
+      <small class="eyebrow">WORKSPACE / OVERVIEW</small><h3>Welcome to your workspace</h3>
+      <div class="card"><small class="eyebrow">EGUI DESK OS</small><p class="big">A focused space for your work.</p><p class="muted">Native Android screens, powered by a Rust engine.</p><span class="pill">Open file manager</span></div>
+      <div class="card row"><span>▤</span><div><b>Files</b><small>Your private workspace</small></div><i>›</i></div>
+      <div class="card row"><span>◐</span><div><b>Themes</b><small>Choose your appearance</small></div><i>›</i></div>
     </div>
-  </div>
-</section>
-
-<section class="wrap" id="preview">
-  <h2>Interface previews</h2>
-  <p class="sub">These are illustrations rebuilt from the app’s source, with sample data. They are not screenshots.</p>
-  <div class="phones">
-    <figure class="phone"><div class="p-head"><span class="mark">◈</span><div><b>COGDESK OS</b><small>BUILT BY SOLONTRICH</small></div><em>ANDROID</em></div>
-      <div class="p-body"><small class="eyebrow">WORKSPACE / OVERVIEW</small><h3>Welcome to Cogdesk</h3>
-        <div class="stats"><div class="card"><small>FILES</small><b>3</b></div><div class="card"><small>PLATFORM</small><b>Android</b></div></div>
-        <small class="eyebrow">QUICK ACCESS</small>
-        <div class="card row"><span>▤</span><div><b>Files</b><small>Browse your CogFS workspace</small></div><i>›</i></div>
-        <div class="card row"><span>&gt;_</span><div><b>Shell</b><small>Open the command workspace</small></div><i>›</i></div>
-        <div class="card row"><span>◐</span><div><b>Themes</b><small>Change the Rustio appearance</small></div><i>›</i></div></div>
-      <figcaption>Home</figcaption></figure>
-    <figure class="phone"><div class="p-head"><span class="mark">◈</span><div><b>COGDESK OS</b><small>BUILT BY SOLONTRICH</small></div><em>ANDROID</em></div>
-      <div class="p-body"><small class="eyebrow">COGFS / FILE MANAGER</small><h3>Your files</h3><p class="muted">Browse and create files in the app workspace.</p>
-        <div class="field"><span>New file name</span><i class="pill">Create</i></div>
-        <div class="card"><small class="eyebrow">WORKSPACE CONTENTS</small>
-          <div class="file"><span>▰</span>projects<em>0</em></div><div class="file"><span>▤</span>notes.txt<em>128</em></div><div class="file"><span>▤</span>todo.txt<em>64</em></div></div></div>
-      <figcaption>Files</figcaption></figure>
-    <figure class="phone"><div class="p-head"><span class="mark">◈</span><div><b>COGDESK OS</b><small>BUILT BY SOLONTRICH</small></div><em>ANDROID</em></div>
-      <div class="p-body"><small class="eyebrow">COGSHELL</small><h3>Internal command workspace</h3><p class="muted">The Android command interface is not connected yet.</p>
-        <div class="card"><small class="eyebrow">IN DEVELOPMENT</small><div class="file"><span>◈</span>CogFS command bridge</div><div class="file"><span>◈</span>Command history</div><div class="file"><span>◈</span>Directory navigation</div></div></div>
-      <figcaption>CogShell (not connected)</figcaption></figure>
-    <figure class="phone"><div class="p-head"><span class="mark">◈</span><div><b>COGDESK OS</b><small>BUILT BY SOLONTRICH</small></div><em>ANDROID</em></div>
-      <div class="p-body"><small class="eyebrow">PERSONALIZATION / THEMES</small><h3>Theme manager</h3><p class="muted">Choose a built-in Cogdesk appearance.</p>
-        <div class="card row"><div><b>Rustio</b><small>Graphite, copper and warm amber</small></div><span class="sw"><u style="background:#0C0F13"></u><u style="background:#191D22"></u><u style="background:#DA7736"></u><u style="background:#9DA3A9"></u></span></div>
-        <div class="card row"><div><b>Midnight</b><small>Deep navy with electric blue</small></div><span class="sw"><u style="background:#0A101C"></u><u style="background:#141E30"></u><u style="background:#4FA6FF"></u><u style="background:#91A4BE"></u></span></div>
-        <div class="card row"><div><b>Forest</b><small>Dark evergreen with mint</small></div><span class="sw"><u style="background:#0C1412"></u><u style="background:#17241F"></u><u style="background:#5BBE89"></u><u style="background:#96AEA0"></u></span></div>
-        <div class="card row"><div><b>Violet</b><small>Charcoal with soft violet</small></div><span class="sw"><u style="background:#120F19"></u><u style="background:#201A2B"></u><u style="background:#AE87EB"></u><u style="background:#A99EBB"></u></span></div></div>
-      <figcaption>Themes</figcaption></figure>
   </div>
 </section>
 
 <section class="wrap" id="features">
-  <h2>Eight workspace sections</h2>
-  <p class="sub">The app’s bottom navigation. Each card says what is in the current build.</p>
+  <h2>One workspace. Eight sections.</h2>
+  <p class="sub">Explore the tools and screens available in the current Android release.</p>
   <div class="grid">
-    <article><span class="ic">⌂</span><h3>Home</h3><p>Workspace overview, file count and quick access.</p><em class="tag ok">In the build</em></article>
-    <article><span class="ic">▤</span><h3>Files</h3><p>List and create files in the app’s private CogFS workspace.</p><em class="tag ok">In the build</em></article>
-    <article><span class="ic">&gt;_</span><h3>CogShell</h3><p>An internal command workspace. The screen is a placeholder for now.</p><em class="tag dev">In development</em></article>
-    <article><span class="ic">▦</span><h3>Storage</h3><p>Shows the workspace location and entry count. Integrity checks and shared Android folders are not connected.</p><em class="tag part">Partly built</em></article>
-    <article><span class="ic">⚙</span><h3>Settings</h3><p>Shows engine and workspace details. Device access settings are not enabled.</p><em class="tag part">Partly built</em></article>
-    <article><span class="ic">◈</span><h3>Apps</h3><p>A launcher that opens the other workspace sections.</p><em class="tag ok">In the build</em></article>
-    <article><span class="ic">ⓘ</span><h3>System</h3><p>Cogdesk identity, architecture, Android release and Rust engine version.</p><em class="tag ok">In the build</em></article>
-    <article><span class="ic">◐</span><h3>Themes</h3><p>Four built-in palettes: Rustio, Midnight, Forest and Violet.</p><em class="tag ok">In the build</em></article>
+    <article><span class="ic">⌂</span><h3>Home</h3><p>View workspace status, file counts and quick access shortcuts.</p><em class="tag ok">Available</em></article>
+    <article><span class="ic">▤</span><h3>Files</h3><p>List and create files inside your app-private workspace.</p><em class="tag ok">Available</em></article>
+    <article><span class="ic">&gt;_</span><h3>Shell</h3><p>View the command workspace screen. Terminal integration remains in development.</p><em class="tag dev">In development</em></article>
+    <article><span class="ic">▦</span><h3>Storage</h3><p>View the workspace path and visible entries. Shared folders and integrity checks remain pending.</p><em class="tag part">Partial</em></article>
+    <article><span class="ic">⚙</span><h3>Settings</h3><p>View engine and workspace details. Device access controls remain pending.</p><em class="tag part">Partial</em></article>
+    <article><span class="ic">◈</span><h3>Apps</h3><p>Open the workspace sections from one launcher screen.</p><em class="tag ok">Available</em></article>
+    <article><span class="ic">ⓘ</span><h3>System</h3><p>View Android version, device architecture and Rust engine details.</p><em class="tag ok">Available</em></article>
+    <article><span class="ic">◐</span><h3>Themes</h3><p>Choose Rustio, Midnight, Forest or Violet.</p><em class="tag ok">Available</em></article>
   </div>
 </section>
 
 <section class="wrap" id="engine">
-  <h2>Rust engine, native Android interface</h2>
+  <h2>Built with native Android and Rust</h2>
   <div class="two">
-    <div class="card"><h3>Native Android interface</h3><p class="muted">Kotlin and Jetpack Compose draw the touch screens, navigation and themes.</p></div>
-    <div class="card"><h3>Rust engine</h3><p class="muted">Rust code handles the workspace, called from Android through JNI. CogFS keeps files inside the app’s private storage.</p></div>
+    <div class="card"><h3>Native Android interface</h3><p class="muted">Kotlin and Jetpack Compose handle the touch interface, navigation and theme controls.</p></div>
+    <div class="card"><h3>Rust engine</h3><p class="muted">Rust provides workspace operations through JNI. The current file workspace uses private app storage.</p></div>
   </div>
-  <p class="sub">Cogdesk runs as an ordinary Android app. Android keeps control of hardware and security.</p>
+  <p class="sub">Egui Desk OS runs as an Android app. It does not replace Android or control the device kernel.</p>
 </section>
 
 <section class="wrap" id="download">
-  <h2>Download for Android</h2>
+  <h2>Download Egui Desk OS</h2>
   <div class="card dl">
     <div>
-      <small class="eyebrow">EARLY TEST BUILD · ARM64</small>
-      <h3>egui-desk-os-android-arm64.zip</h3>
-      <p class="muted">Contains <code>app-debug.apk</code>. Version 0.3.0, about 9.5 MB. Needs Android 8.0 or later on a 64-bit ARM phone.</p>
+      <small class="eyebrow">SIGNED RELEASE · ANDROID ARM64</small>
+      <h3>Egui Desk OS 0.3.0</h3>
+      <p class="muted">Install the APK directly on a compatible Android phone. File size: approximately 7.2 MB.</p>
       <ul class="facts">
-        <li>Built by GitHub Actions on 15 December 2026 from commit <a href="https://github.com/Solontrich-system/egui-desk-os/commit/caabbb4723b0f1a12e22b3d313242e54878d3185">caabbb4</a> on main.</li>
-        <li>It installs as <b>Egui Desk OS</b>, the app’s earlier name. The launcher name has not been changed yet.</li>
-        <li>It is a debug build, meant for testing.</li>
+        <li>Package: <b>com.eguideskos.app</b></li>
+        <li>Version: <b>0.3.0</b> · Version code: <b>3</b></li>
+        <li>Minimum Android version: <b>8.0</b></li>
+        <li>Architecture: <b>64-bit ARM</b></li>
+        <li>Release APK uses the project signing key.</li>
       </ul>
-      <div class="actions"><a class="btn" href="downloads/egui-desk-os-android-arm64.zip" download>Download ZIP</a><a class="btn ghost" href="https://github.com/Solontrich-system/egui-desk-os/actions/runs/49499727353">View the build run</a></div>
-      <p class="fine"><b>Is this the newest?</b> It was the latest successful build when this page was published. For anything newer, check <a href="https://github.com/Solontrich-system/egui-desk-os/actions/workflows/android.yml">the Android APK workflow</a>. This page does not update itself.</p>
+      <div class="actions"><a class="btn" href="downloads/app-release.apk" download="Egui-Desk-OS-0.3.0-arm64.apk">Download APK</a><a class="btn ghost" href="downloads/app-release.apk.sha256" download>Download SHA-256</a></div>
+      <p class="fine">Keep the signing key safe. Future updates must use the same signing key.</p>
     </div>
-    <div class="hashes"><small class="eyebrow">CHECK YOUR DOWNLOAD (SHA-256)</small>
-      <p class="muted">ZIP</p><code>f45f33c5459db198e5c3c3b92ac87de4d2ddbb89615bc376e5864751410f1416</code>
-      <p class="muted">app-debug.apk inside it</p><code>59ddf0fd93c4bc725e12a78cbe3c62c4a2a2bee3e51a0bc4faaffc867ee10921</code></div>
+    <div class="hashes"><small class="eyebrow">VERIFY YOUR DOWNLOAD</small>
+      <p class="muted">SHA-256 checksum</p><code>7209f6d8c2cf9e177145ba0fd4468df1e808506ec048092d5e2fabe92a617995</code>
+      <p class="fine">Compare this value with your downloaded APK checksum.</p></div>
   </div>
 </section>
 
 <section class="wrap" id="install">
-  <h2>Install</h2>
+  <h2>Install on Android</h2>
   <ol class="steps">
-    <li><b>Download the ZIP</b><span>Use the button above on your phone. It needs no GitHub account.</span></li>
-    <li><b>Extract it</b><span>Open the ZIP in a file manager that can extract archives and extract <code>app-debug.apk</code>. Android’s Files app can do this on many phones.</span></li>
-    <li><b>Allow the install</b><span>Tap the APK. When Android asks, allow installs from that app, then go back and tap Install.</span></li>
-    <li><b>Open Egui Desk OS</b><span>Look for it in your app list. Play Protect may warn about a debug build you installed yourself.</span></li>
-    <li><b>Tidy up</b><span>Turn off “install unknown apps” for that file manager when you are done.</span></li>
+    <li><b>Download the APK</b><span>Tap the Download APK button above on your Android phone.</span></li>
+    <li><b>Open the downloaded file</b><span>Use your phone’s Downloads app or file manager.</span></li>
+    <li><b>Approve the installer</b><span>Android might ask permission to install apps from your file manager. Allow it for this installation.</span></li>
+    <li><b>Review Play Protect</b><span>New independent apps can trigger a developer warning. Install only when you trust the APK source.</span></li>
+    <li><b>Launch Egui Desk OS</b><span>Find Egui Desk OS in your app list and open it.</span></li>
   </ol>
-  <p class="fine">Downloading the artifact from GitHub Actions instead? That needs a GitHub login and the file is kept for a limited time, until 14 January 2027 for this run. The ZIP above does not expire.</p>
+  <p class="fine">Keep Play Protect enabled. Stop if it reports harmful behaviour or malware.</p>
 </section>
 
 <section class="wrap" id="status">
-  <h2>Project status</h2>
+  <h2>Current project status</h2>
   <div class="cols">
-    <div class="st ok"><h3>Implemented</h3><ul><li>Android shell with eight sections</li><li>Rust engine called through JNI</li><li>CogFS: list and create files in private app storage</li><li>Four built-in themes</li><li>Automatic ARM64 debug builds on GitHub Actions</li></ul></div>
-    <div class="st dev"><h3>Under development</h3><ul><li>Shared Android storage</li><li>Full CogShell integration</li><li>Database features</li><li>Storage health and integrity checks</li><li>Persistent settings</li></ul></div>
-    <div class="st plan"><h3>Not started</h3><ul><li>Release-signed builds</li><li>Sandboxed apps with WebAssembly</li></ul></div>
+    <div class="st ok"><h3>Available now</h3><ul><li>Native Android workspace shell</li><li>Rust engine connected through JNI</li><li>File listing and file creation</li><li>Private app storage</li><li>Eight workspace sections</li><li>Four selectable themes</li><li>Signed ARM64 release APK</li></ul></div>
+    <div class="st dev"><h3>In development</h3><ul><li>Connected terminal and command history</li><li>Shared Android folder access</li><li>Persistent SQLite data features</li><li>Storage integrity checks</li><li>Full settings persistence</li></ul></div>
+    <div class="st plan"><h3>Planned</h3><ul><li>Touch text editor</li><li>Desktop windows and taskbar</li><li>Rust GPU rendering</li><li>Sandboxed application support</li></ul></div>
   </div>
-  <p class="fine">Status is taken from the repository source and notes. Cogdesk does not replace Android.</p>
+  <p class="fine">Feature status reflects the current release. Planned items are not available yet.</p>
 </section>
 
 <section class="wrap" id="roadmap">
-  <h2>Roadmap</h2>
-  <p class="sub">Plans, not promises. Order and timing may change.</p>
+  <h2>What comes next</h2>
+  <p class="sub">Development priorities for future releases.</p>
   <div class="road">
-    <div class="card"><small class="eyebrow">NEXT</small><ul><li>Android folder picker for shared storage</li><li>Rename the launcher label to Cogdesk OS</li><li>Connect CogShell to CogFS</li></ul></div>
-    <div class="card"><small class="eyebrow">THEN</small><ul><li>Database storage</li><li>Storage integrity checks</li><li>Settings that persist</li></ul></div>
-    <div class="card"><small class="eyebrow">LATER</small><ul><li>Release signing and a stable release</li><li>Text editor and terminal</li><li>Sandboxed WebAssembly apps</li></ul></div>
-  </div>
-</section>
-
-<section class="wrap" id="source">
-  <h2>Source and links</h2>
-  <div class="links">
-    <a class="card" href="https://github.com/Solontrich-system/egui-desk-os"><b>GitHub repository</b><small>Solontrich-system/egui-desk-os</small></a>
-    <a class="card" href="https://github.com/Solontrich-system/egui-desk-os/blob/main/android/README.md"><b>Android app notes</b><small>Architecture and local build steps</small></a>
-    <a class="card" href="https://github.com/Solontrich-system/egui-desk-os/actions/workflows/android.yml"><b>Android APK workflow</b><small>All builds</small></a>
-    <a class="card" href="https://github.com/Solontrich-system/egui-desk-os/actions/runs/49499727353"><b>Build run 49499727353</b><small>Source of the download above</small></a>
-    <a class="card" href="https://github.com/Solontrich-system/egui-desk-os/tree/main/kernel"><b>UEFI kernel prototype</b><small>An earlier experiment in the repository</small></a>
-    <a class="card" href="https://github.com/Solontrich-system/egui-desk-os/blob/main/LICENSE"><b>License</b><small>Terms for the source code</small></a>
+    <div class="card"><small class="eyebrow">NEXT</small><ul><li>Connect the terminal to Rust services</li><li>Add Android shared-folder access</li><li>Improve file management</li></ul></div>
+    <div class="card"><small class="eyebrow">AFTER THAT</small><ul><li>Connect SQLite persistence</li><li>Add a text editor</li><li>Expand system settings</li></ul></div>
+    <div class="card"><small class="eyebrow">FUTURE</small><ul><li>Add desktop window management</li><li>Build the Rust GPU renderer</li><li>Explore sandboxed applications</li></ul></div>
   </div>
 </section>
 </main>
 
-<footer class="wrap"><p><b>COGDESK OS</b> · Built by Solontrich · Android-first development</p><p>Android is a trademark of Google LLC. Cogdesk OS is an independent project.</p></footer>
+<footer class="wrap"><p><b>EGUI DESK OS</b> · Built by Solontrich</p><p>An independent Android workspace project. Android is a trademark of Google LLC.</p></footer>
 <script src="script.js"></script>
 </body>
 </html>
