@@ -55,7 +55,7 @@ footer{border-top:1px solid var(--line);padding-block:28px;color:var(--muted);fo
 @media(max-width:700px){#menu{display:block}nav{display:none;width:100%;flex-direction:column;gap:4px;padding:10px 0}nav.open{display:flex}nav a{padding:8px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* Egui Desk OS Rust logo identity */
+/* Oxide Edge OS Rust logo identity */
 .brand-logo{width:42px;height:42px;object-fit:contain;border-radius:50%;box-shadow:0 0 18px #087ff455}
 .hero-logo{display:block;width:min(100%,310px);height:auto;object-fit:contain;margin:0 0 22px;filter:drop-shadow(0 12px 28px #006cff30)}
 .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:8px}
