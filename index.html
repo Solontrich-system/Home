@@ -18,18 +18,18 @@
   <a class="brand" href="#top"><img class="brand-logo" src="assets/oxide-edge-os-logo.webp" alt="Oxide Edge OS Rust logo"><span><b>OXIDE EDGE OS</b><small>BUILT BY SOLONTRICH</small></span></a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav">
-    <a href="#features">Features</a><a href="#download">Download</a><a href="#install">Install</a><a href="#status">Status</a><a href="#roadmap">Roadmap</a>
+    <a href="#features">Features</a><a href="#install">Install</a><a href="#status">Status</a><a href="#roadmap">Roadmap</a>
   </nav>
 </div></header>
 
 <main id="top">
 <section class="wrap hero">
   <div>
-    <span class="chip">ANDROID · RUST ENGINE · VERSION 0.4.0</span>
+    <span class="chip">ANDROID · RUST ENGINE · STABLE VERSION 0.1.0</span>
     <h1>Your phone. A new desktop-style workspace.</h1>
     <p class="lead">Oxide Edge OS brings a touch-first workspace to Android. It pairs a native interface with a Rust engine.</p>
-    <div class="actions"><a class="btn" href="#download">View available downloads</a><a class="btn ghost" href="#features">Explore features</a></div>
-    <p class="fine">Signed ARM64 release build. Requires Android 8.0 or later.</p>
+    <div class="actions"><a class="btn" href="#features">Explore features</a></div>
+    <p class="fine">Stable signed ARM64 release. Requires Android 8.0 or later.</p>
   </div>
   <div class="phone hero-phone" aria-hidden="true">
     <div class="p-head"><span class="mark">▤</span><div><b>OXIDE EDGE OS</b><small>BUILT BY SOLONTRICH</small></div><em>ANDROID</em></div>
@@ -66,43 +66,11 @@
   <p class="sub">Oxide Edge OS runs as an Android app. It does not replace Android or control the device kernel.</p>
 </section>
 
-<section class="wrap" id="download">
-  <h2>Download Oxide Edge OS</h2>
-  <div class="card dl">
-    <div>
-      <small class="eyebrow">PREVIOUS BUILD · ANDROID ARM64</small>
-      <h3>Previous build 0.4.0</h3>
-      <p class="muted">This archived APK predates the Oxide Edge OS rename. The new 0.5.0 APK is being built.</p>
-      <ul class="facts">
-        <li>Version: <b>0.4.0</b> · Version code: <b>4</b></li>
-        <li>Minimum Android version: <b>8.0</b></li>
-        <li>Architecture: <b>64-bit ARM</b></li>
-        <li>Release APK uses the project signing key.</li>
-      </ul>
-      <div class="actions"><a class="btn" href="downloads/app-release4.apk" download="Previous-Android-0.4.0.apk">Download Previous APK</a><a class="btn ghost" href="downloads/app-release4.apk.sha256" download>Previous SHA-256</a></div>
-    </div>
-    <div class="hashes"><small class="eyebrow">VERIFY YOUR DOWNLOAD</small>
-      <p class="muted">SHA-256 checksum</p><code>2dcdbf5fb0f090ddb88486a78a1005ff5a193196e75bb5d94f22fc1cc4d5f968</code>
-      <p class="fine">Compare this value with your downloaded APK checksum.</p></div>
-  </div>
-
-  <div class="card dl previous-release">
-    <div>
-      <small class="eyebrow">PREVIOUS RELEASE · ANDROID ARM64</small>
-      <h3>Archived build 0.3.0</h3>
-      <p class="muted">Previous APK retained for existing users and rollback needs.</p>
-      <div class="actions"><a class="btn ghost" href="downloads/app-release.apk" download="Archived-Android-0.3.0.apk">Download Previous APK</a><a class="btn ghost" href="downloads/app-release.apk.sha256" download>Download Previous SHA-256</a></div>
-    </div>
-    <div class="hashes"><small class="eyebrow">PREVIOUS APK CHECKSUM</small>
-      <p class="muted">SHA-256 checksum</p><code>7209f6d8c2cf9e177145ba0fd4468df1e808506ec048092d5e2fabe92a617995</code>
-    </div>
-  </div>
-</section>
 
 <section class="wrap" id="install">
   <h2>Install on Android</h2>
   <ol class="steps">
-    <li><b>Download the APK</b><span>Tap the Download APK button above on your Android phone.</span></li>
+    <li><b>Download the APK</b><span>Open the download section near the bottom of this page.</span></li>
     <li><b>Open the downloaded file</b><span>Use your phone’s Downloads app or file manager.</span></li>
     <li><b>Approve the installer</b><span>Android might ask permission to install apps from your file manager. Allow it for this installation.</span></li>
     <li><b>Review Play Protect</b><span>New independent apps can trigger a developer warning. Install only when you trust the APK source.</span></li>
@@ -128,6 +96,54 @@
     <div class="card"><small class="eyebrow">NEXT</small><ul><li>Connect the terminal to Rust services</li><li>Add Android shared-folder access</li><li>Improve file management</li></ul></div>
     <div class="card"><small class="eyebrow">AFTER THAT</small><ul><li>Connect SQLite persistence</li><li>Add a text editor</li><li>Expand system settings</li></ul></div>
     <div class="card"><small class="eyebrow">FUTURE</small><ul><li>Add desktop window management</li><li>Build the Rust GPU renderer</li><li>Explore sandboxed applications</li></ul></div>
+  </div>
+</section>
+
+<section class="wrap" id="download">
+  <h2>Download Oxide Edge OS</h2>
+  <div class="card dl">
+    <div>
+      <small class="eyebrow">STABLE RELEASE · ANDROID ARM64</small>
+      <h3>Oxide Edge OS 0.1.0</h3>
+      <p class="muted">First stable release. Install the signed ARM64 APK on your Android device.</p>
+      <ul class="facts">
+        <li>Version: <b>0.1.0</b> · Version code: <b>5</b></li>
+        <li>Minimum Android version: <b>8.0</b></li>
+        <li>Architecture: <b>64-bit ARM</b></li>
+        <li>Release APK uses the project signing key.</li>
+      </ul>
+      <div class="actions"><a class="btn" href="downloads/oxide-edge-os-android-arm64-signed.apk" download="Oxide-Edge-OS-0.1.0-arm64.apk">Download Stable APK</a><a class="btn ghost" href="downloads/oxide-edge-os-android-arm64-signed.sha256" download>SHA-256 Checksum</a></div>
+    </div>
+    <div class="hashes"><small class="eyebrow">VERIFY YOUR DOWNLOAD</small>
+      <p class="muted">SHA-256 checksum</p><code>2251f5a910c57a50989b3eea5e5fdabd84a68d7578e08d95a921416016db2ff1</code>
+      <p class="fine">Compare this value with your downloaded APK checksum.</p></div>
+  </div>
+
+  <div class="card dl previous-release">
+    <div>
+      <small class="eyebrow">ARCHIVED RELEASE · ANDROID ARM64</small>
+      <h3>Previous build 0.4.0</h3>
+      <p class="muted">Archived APK retained for existing users and rollback needs.</p>
+      <ul class="facts">
+        <li>Version: <b>0.4.0</b> · Version code: <b>4</b></li>
+        <li>Minimum Android version: <b>8.0</b></li>
+        <li>Architecture: <b>64-bit ARM</b></li>
+      </ul>
+      <div class="actions"><a class="btn ghost" href="downloads/app-release4.apk" download="Archived-Android-0.4.0.apk">Download Previous APK</a><a class="btn ghost" href="downloads/app-release4.apk.sha256" download>Previous SHA-256</a></div>
+    </div>
+    <div class="hashes"><small class="eyebrow">PREVIOUS APK CHECKSUM</small>
+      <p class="muted">SHA-256 checksum</p><code>2dcdbf5fb0f090ddb88486a78a1005ff5a193196e75bb5d94f22fc1cc4d5f968</code></div>
+  </div>
+
+  <div class="card dl previous-release">
+    <div>
+      <small class="eyebrow">ARCHIVED RELEASE · ANDROID ARM64</small>
+      <h3>Archived build 0.3.0</h3>
+      <p class="muted">Previous APK retained for existing users and rollback needs.</p>
+      <div class="actions"><a class="btn ghost" href="downloads/app-release.apk" download="Archived-Android-0.3.0.apk">Download Previous APK</a><a class="btn ghost" href="downloads/app-release.apk.sha256" download>Previous SHA-256</a></div>
+    </div>
+    <div class="hashes"><small class="eyebrow">PREVIOUS APK CHECKSUM</small>
+      <p class="muted">SHA-256 checksum</p><code>7209f6d8c2cf9e177145ba0fd4468df1e808506ec048092d5e2fabe92a617995</code></div>
   </div>
 </section>
 </main>
