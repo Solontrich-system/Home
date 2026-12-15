@@ -6,12 +6,16 @@
 <meta name="theme-color" content="#0C0F13">
 <title>Egui Desk OS | Built by Solontrich</title>
 <meta name="description" content="Egui Desk OS is a touch-first Android workspace with a native interface and a Rust engine. Built by Solontrich.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C0F13'/%3E%3Cpath d='M14 18h36M14 32h28M14 46h36' stroke='%23DA7736' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:title" content="Egui Desk OS | Built by Solontrich">
+<meta property="og:description" content="A desktop-style Android workspace powered by Rust.">
+<meta property="og:image" content="assets/egui-desk-os-logo.webp">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/webp" href="assets/egui-desk-os-logo.webp">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="top"><div class="wrap bar">
-  <a class="brand" href="#top"><span class="mark">▤</span><span><b>EGUI DESK OS</b><small>BUILT BY SOLONTRICH</small></span></a>
+  <a class="brand" href="#top"><img class="brand-logo" src="assets/egui-desk-os-logo.webp" alt="Egui Desk OS Rust logo"><span><b>EGUI DESK OS</b><small>BUILT BY SOLONTRICH</small></span></a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav">
     <a href="#features">Features</a><a href="#download">Download</a><a href="#install">Install</a><a href="#status">Status</a><a href="#roadmap">Roadmap</a>
@@ -21,6 +25,7 @@
 <main id="top">
 <section class="wrap hero">
   <div>
+    <img class="hero-logo" src="assets/egui-desk-os-logo.webp" alt="Egui Desk OS logo featuring the Rust programming language emblem">
     <span class="chip">ANDROID · RUST ENGINE · VERSION 0.3.0</span>
     <h1>Your phone. A new desktop-style workspace.</h1>
     <p class="lead">Egui Desk OS brings a touch-first workspace to Android. It pairs a native interface with a Rust engine.</p>
@@ -118,7 +123,7 @@
 </section>
 </main>
 
-<footer class="wrap"><p><b>EGUI DESK OS</b> · Built by Solontrich</p><p>An independent Android workspace project. Android is a trademark of Google LLC.</p></footer>
+<footer class="wrap"><div class="footer-brand"><img src="assets/egui-desk-os-logo.webp" alt=""><p><b>EGUI DESK OS</b> · Built by Solontrich</p></div><p>An independent Android workspace project. Android is a trademark of Google LLC.</p></footer>
 <script src="script.js"></script>
 </body>
 </html>
