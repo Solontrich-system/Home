@@ -25,7 +25,7 @@
 <main id="top">
 <section class="wrap hero">
   <div>
-    <span class="chip">ANDROID · RUST ENGINE · STABLE VERSION 0.1.0</span>
+    <span class="chip">ANDROID · KOTLIN · JETPACK COMPOSE · RUST ENGINE</span>
     <h1>Your phone. A new desktop-style workspace.</h1>
     <p class="lead">Oxide Edge OS brings a touch-first workspace to Android. It pairs a native interface with a Rust engine.</p>
     <div class="actions"><a class="btn" href="#features">Explore features</a></div>
@@ -43,17 +43,17 @@
 </section>
 
 <section class="wrap" id="features">
-  <h2>One workspace. Eight sections.</h2>
-  <p class="sub">Explore the tools and screens available in the current Android release.</p>
+  <h2>One workspace. Nine sections.</h2>
+  <p class="sub">Explore the tools and screens in the current Android release.</p>
   <div class="grid">
     <article><span class="ic">⌂</span><h3>Home</h3><p>View workspace status, file counts and quick access shortcuts.</p><em class="tag ok">Available</em></article>
     <article><span class="ic">▤</span><h3>Files</h3><p>List and create files inside your app-private workspace.</p><em class="tag ok">Available</em></article>
-    <article><span class="ic">&gt;_</span><h3>Shell</h3><p>View the command workspace screen. Terminal integration remains in development.</p><em class="tag dev">In development</em></article>
+    <article><span class="ic">▣</span><h3>Shared</h3><p>Choose a shared Android folder through the system document picker.</p><em class="tag ok">Available</em></article>
     <article><span class="ic">▦</span><h3>Storage</h3><p>View the workspace path and visible entries. Shared folders and integrity checks remain pending.</p><em class="tag part">Partial</em></article>
-    <article><span class="ic">⚙</span><h3>Settings</h3><p>View engine and workspace details. Device access controls remain pending.</p><em class="tag part">Partial</em></article>
+    <article><span class="ic">⚙</span><h3>Settings</h3><p>Open Theme Manager, System Information and System Configuration.</p><em class="tag ok">Available</em></article>
     <article><span class="ic">◈</span><h3>Apps</h3><p>Open the workspace sections from one launcher screen.</p><em class="tag ok">Available</em></article>
     <article><span class="ic">ⓘ</span><h3>System</h3><p>View Android version, device architecture and Rust engine details.</p><em class="tag ok">Available</em></article>
-    <article><span class="ic">◐</span><h3>Themes</h3><p>Choose Rustio, Midnight, Forest or Violet.</p><em class="tag ok">Available</em></article>
+    <article><span class="ic">◐</span><h3>Themes</h3><p>Use the unified Rust Dark theme across the app.</p><em class="tag ok">Available</em></article>
   </div>
 </section>
 
@@ -103,20 +103,23 @@
   <h2>Download Oxide Edge OS</h2>
   <div class="card dl">
     <div>
-      <small class="eyebrow">STABLE RELEASE · ANDROID ARM64</small>
+      <small class="eyebrow">SIGNED RELEASE BUILD · ANDROID ARM64</small>
       <h3>Oxide Edge OS 0.1.0</h3>
-      <p class="muted">First stable release. Install the signed ARM64 APK on your Android device.</p>
+      <p class="muted">Oxide Edge OS 0.1.0 with the updated native Android interface and Rust engine.</p>
       <ul class="facts">
         <li>Version: <b>0.1.0</b> · Version code: <b>5</b></li>
         <li>Minimum Android version: <b>8.0</b></li>
         <li>Architecture: <b>64-bit ARM</b></li>
-        <li>Release APK uses the project signing key.</li>
+        <li>Application ID: <b>com.oxideedgeos.app</b></li>
+        <li>Workspace: <b>/data/user/0/com.oxideedgeos.app/files</b></li>
+        <li>Release APK is signed.</li>
       </ul>
       <div class="actions"><a class="btn" href="downloads/oxide-edge-os-android-arm64-signed.apk" download="Oxide-Edge-OS-0.1.0-arm64.apk">Download Stable APK</a><a class="btn ghost" href="downloads/oxide-edge-os-android-arm64-signed.sha256" download>SHA-256 Checksum</a></div>
     </div>
     <div class="hashes"><small class="eyebrow">VERIFY YOUR DOWNLOAD</small>
-      <p class="muted">SHA-256 checksum</p><code>2251f5a910c57a50989b3eea5e5fdabd84a68d7578e08d95a921416016db2ff1</code>
-      <p class="fine">Compare this value with your downloaded APK checksum.</p></div>
+      <p class="muted">SHA-256 checksum</p><code>2b04a51d5ff743c83b779b8f8e3f938e0343cbaeed4b5eae1c4db2831f54df49</code>
+      <p class="fine">Compare this value with your downloaded APK checksum.</p>
+      <p class="fine">The updated application ID requires a fresh install. Back up app data before removing an older package.</p></div>
   </div>
 
 </section>
