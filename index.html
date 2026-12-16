@@ -61,7 +61,7 @@
   <h2>Built with native Android and Rust</h2>
   <div class="two">
     <div class="card"><h3>Native Android interface</h3><p class="muted">Kotlin and Jetpack Compose handle the touch interface, navigation and theme controls.</p></div>
-    <div class="card"><h3>Rust engine</h3><p class="muted">Rust provides workspace operations through JNI. The current file workspace uses private app storage.</p></div>
+    <div class="card"><h3>Rust engine</h3><p class="muted">Rust provides file operations through JNI. Android private storage backs the app workspace.</p></div>
   </div>
   <p class="sub">Oxide Edge OS runs as an Android app. It does not replace Android or control the device kernel.</p>
 </section>
@@ -82,9 +82,9 @@
 <section class="wrap" id="status">
   <h2>Current project status</h2>
   <div class="cols">
-    <div class="st ok"><h3>Available now</h3><ul><li>Native Android workspace shell</li><li>Rust engine connected through JNI</li><li>File listing and file creation</li><li>Private app storage</li><li>Eight workspace sections</li><li>Four selectable themes</li><li>Signed ARM64 release APK</li></ul></div>
-    <div class="st dev"><h3>In development</h3><ul><li>Connected terminal and command history</li><li>Shared Android folder access</li><li>Persistent SQLite data features</li><li>Storage integrity checks</li><li>Full settings persistence</li></ul></div>
-    <div class="st plan"><h3>Planned</h3><ul><li>Touch text editor</li><li>Desktop windows and taskbar</li><li>Rust GPU rendering</li><li>Sandboxed application support</li></ul></div>
+    <div class="st ok"><h3>Available now</h3><ul><li>Native Android workspace shell</li><li>Rust engine connected through JNI</li><li>File listing and file creation</li><li>Private app storage</li><li>Nine workspace sections</li><li>One unified Rust Dark theme</li><li>Bottom navigation taskbar</li><li>Android shared-folder picker</li><li>Signed ARM64 release APK</li></ul></div>
+    <div class="st dev"><h3>In development</h3><ul><li>Expanded shared storage operations</li><li>Persistent SQLite data features</li><li>Storage integrity checks</li><li>Full settings persistence</li></ul></div>
+    <div class="st plan"><h3>Planned</h3><ul><li>Touch text editor</li><li>Expanded desktop-style workspace features</li><li>Rust GPU rendering</li><li>Sandboxed application support</li></ul></div>
   </div>
   <p class="fine">Feature status reflects the current release. Planned items are not available yet.</p>
 </section>
@@ -93,7 +93,7 @@
   <h2>What comes next</h2>
   <p class="sub">Development priorities for future releases.</p>
   <div class="road">
-    <div class="card"><small class="eyebrow">NEXT</small><ul><li>Connect the terminal to Rust services</li><li>Add Android shared-folder access</li><li>Improve file management</li></ul></div>
+    <div class="card"><small class="eyebrow">NEXT</small><ul><li>Improve file management</li></ul></div>
     <div class="card"><small class="eyebrow">AFTER THAT</small><ul><li>Connect SQLite persistence</li><li>Add a text editor</li><li>Expand system settings</li></ul></div>
     <div class="card"><small class="eyebrow">FUTURE</small><ul><li>Add desktop window management</li><li>Build the Rust GPU renderer</li><li>Explore sandboxed applications</li></ul></div>
   </div>
