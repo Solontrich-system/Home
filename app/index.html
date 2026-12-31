@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090d11">
+  <meta name="description" content="Try the Oxide Edge OS interactive browser demo. Explore its desktop, file manager, app launcher, shell, and WASM security model without installing the Android app.">
+  <title>Oxide Edge OS | Interactive Demo</title>
+  <link rel="icon" href="assets/oxide_edge_logo.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#home" data-view="home">
+        <img src="assets/oxide_edge_logo.webp" alt="Oxide Edge OS logo">
+        <span><b>OXIDE <i>EDGE</i></b><small>BEYOND LIMITS. BUILT IN RUST.</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav">
+        <button class="nav-item active" data-view="home"><span>⌂</span>Overview</button>
+        <button class="nav-item" data-view="files"><span>▤</span>File manager</button>
+        <button class="nav-item" data-view="apps"><span>▦</span>Applications</button>
+        <button class="nav-item" data-view="shell"><span>›_</span>Shell</button>
+        <button class="nav-item" data-view="storage"><span>▥</span>Storage</button>
+      </nav>
+      <div class="side-label side-label-spaced">SYSTEM</div>
+      <nav class="side-nav">
+        <button class="nav-item" data-view="sandbox"><span>⬡</span>WASM sandbox</button>
+        <button class="nav-item" data-view="source"><span>⌘</span>Under the hood</button>
+        <button class="nav-item" data-view="settings"><span>⚙</span>Settings</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="demo-tag"><span class="live-dot"></span> LIVE BROWSER DEMO</div>
+        <p>This preview runs in your browser. It does not install or boot Android.</p>
+        <span class="version">OXIDE EDGE OS · WEB PREVIEW</span>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><img src="assets/oxide_edge_logo.webp" alt=""><b>OXIDE <i>EDGE</i></b></div>
+        <div class="breadcrumb"><span>OXIDE EDGE OS</span><b>/</b><strong id="page-name">Overview</strong></div>
+        <div class="top-actions"><span class="connection"><span class="live-dot"></span><span id="connection-label">Browser ready</span></span><button class="icon-button" id="quick-settings" title="Open settings" aria-label="Open settings">⚙</button></div>
+      </header>
+      <section id="view" class="view" tabindex="-1" aria-live="polite"></section>
+      <nav class="mobile-nav" aria-label="Quick navigation"><button data-view="home"><span>⌂</span>Home</button><button data-view="files"><span>▤</span>Files</button><button data-view="apps"><span>▦</span>Apps</button><button data-view="shell"><span>›_</span>Shell</button><button data-view="settings"><span>⚙</span>Settings</button></nav>
+      <footer class="footer"><span>OXIDE EDGE OS</span><span>Interactive preview · Data stays in this browser</span><button data-view="source">How this demo works ↗</button></footer>
+    </main>
+  </div>
+  <input id="file-picker" type="file" multiple hidden>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
